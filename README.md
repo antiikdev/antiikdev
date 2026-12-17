@@ -29,6 +29,21 @@ historical VMS data availability in Finland.
 - Databases: PostgreSQL
 - Web and geospatial: React, Next.js, Leaflet
 
+## Personal experiments
+
+Outside my professional work, I enjoy exploring mathematics, probability,
+complex systems and computer architecture.
+
+- [Bernoulli](https://github.com/antiikdev/Bernoulli) – Probability, risk and
+geometric means.
+- [Pandemic](https://github.com/antiikdev/pandemic) – Stochastic infection
+spread modelling.
+- [Assembly](https://github.com/antiikdev/Assembly) – x64 assembly and
+C/C++ interoperability.
+
+These are historical hobby projects developed out of personal curiosity.
+Known errors and limitations are documented in their respective repositories.
+
 ## Links & contact
 
 - Company website: [roadminded.com](https://roadminded.com)
