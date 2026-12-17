@@ -1,29 +1,38 @@
-### :raised_hand_with_fingers_splayed::grinning: Hello, I’m @antiikdev
+# Ilkka Kotilainen
 
-## :cupid: Topics that I'm interested
-- Code tuning as a hobby,
-- small applications, web development, games, etc. what comes to mind.
+**Founder & CEO of RoadMinded Systems | Software Developer | ITS Specialist**
 
-**Example projects from my repositories:**
-- [Small simulation of pandemic math (Java)](https://github.com/antiikdev/pandemic)
-- [Software to store research participant information (Java)](https://github.com/antiikdev/ohj2)
-- [Assembly x64 (MASM) and C/C++ small practice projects](https://github.com/antiikdev/Assembly/tree/master)
-- [Clicker game using Monogame C# framework](https://github.com/antiikdev/ohj1ht)
-- [Caesar Chipher cryptography (Java)](https://github.com/antiikdev/caesar-chipher)
+Technology entrepreneur from Finland and based in Taiwan,
+working across Europe and Asia.
 
-## :books: My languages
-Knowledge level in rank order (most knowledge is first)
-- Java
-- Python
-- Javascript
-- C#
-- SQL
-- C++
-- C
-- Assembly (GNU AT&T x86-64 and MASM "Intel" x64)
-- Ruby
-- Smalltalk
+I design, develop and operate software systems for intelligent transport,
+traffic management and connected mobility.
 
-## :mailbox: Contact information
-- antiikdev@gmail.com
-- www.antiik.dev
+## Current areas of work
+
+- Intelligent Transport Systems (ITS)
+- Cooperative ITS (C-ITS) and V2X communication
+- Traffic data integration, analytics and visualisation
+- Cloud-based software and data platforms
+- Applied artificial intelligence
+
+## Selected projects
+
+- [Tunnelimestari](https://roadminded.com) – Traffic monitoring and historical
+data analysis for road tunnels.
+- [Digitraffic VMS History Availability](https://github.com/roadminded/digitraffic-vms-history-availability) – Open-source tool for analysing
+historical VMS data availability in Finland.
+
+## Technologies
+
+- Programming: Python, Java, JavaScript, TypeScript, SQL
+- Cloud and infrastructure: Google Cloud, Docker, Linux
+- Databases: PostgreSQL
+- Web and geospatial: React, Next.js, Leaflet
+
+## Links & contact
+
+- Company website: [roadminded.com](https://roadminded.com)
+- GitHub organisation: [RoadMinded Systems](https://github.com/roadminded)
+- Personal website: [antiik.dev](https://antiik.dev)
+- Email: ilkka@roadminded.com
