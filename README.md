@@ -2,8 +2,7 @@
 
 **Founder & CEO of RoadMinded Systems | Software Developer | ITS Specialist**
 
-Technology entrepreneur from Finland and based in Taiwan,
-working across Europe and Asia.
+Finnish technology entrepreneur based in Taiwan, working across Europe and Asia.
 
 I design, develop and operate software systems for intelligent transport,
 traffic management and connected mobility.
