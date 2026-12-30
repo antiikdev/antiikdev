@@ -17,10 +17,10 @@ traffic management and connected mobility.
 
 ## Selected projects
 
-- [Tunnelimestari](https://roadminded.com) – Traffic monitoring and historical
-data analysis for road tunnels.
+- [TunnelMaster](https://roadminded.com) – Traffic monitoring and historical
+data analysis for road tunnels (Finnish: Tunnelimestari).
 - [Digitraffic VMS History Availability](https://github.com/roadminded/digitraffic-vms-history-availability) – Open-source tool for analysing
-historical VMS data availability in Finland.
+historical variable message sign (VMS) data availability in Finland.
 
 ## Technologies
 
@@ -41,7 +41,7 @@ spread modelling.
 - [Assembly](https://github.com/antiikdev/Assembly) – x64 assembly and
 C/C++ interoperability.
 
-These are historical hobby projects developed out of personal curiosity.
+These are small historical hobby projects developed out of personal curiosity.
 Known errors and limitations are documented in their respective repositories.
 
 ## Links & contact
